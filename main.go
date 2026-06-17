@@ -23,6 +23,7 @@ func tambahResep(data *arrResep, jumlah *int) {
 		fmt.Println("Data penuh.")
 		return
 	}
+	fmt.Println("GUNAKAN _ (UNDERSCORE) SEBAGAI PENGGANTI SPASI")
 	fmt.Print("Judul resep: ")
 	fmt.Scanln(&data[*jumlah].Judul)
 
@@ -331,9 +332,111 @@ func menu(data *arrResep, jumlah *int) {
 	}
 }
 
+func initDummyData(data *arrResep, jumlah *int) {
+	// resep 1 nasi goreng
+	data[0].Judul = "Nasi_Goreng"
+	data[0].Kategori = "Makanan_Utama"
+	data[0].BahanUtama = "Nasi"
+	data[0].Durasi = 15
+	data[0].JmlBahan = 5
+	data[0].JmlLangkah = 4
+	data[0].Bahan[0] = "Nasi_putih_2_piring"
+	data[0].Bahan[1] = "Telur_2_butir"
+	data[0].Bahan[2] = "Bawang_merah_4_siung"
+	data[0].Bahan[3] = "Bawang_putih_3_siung"
+	data[0].Bahan[4] = "Kecap_manis_2_sdm"
+	data[0].Langkah[0] = "Tumis_bawang_hingga_harum"
+	data[0].Langkah[1] = "Masukkan_telur_lalu_orak-arik"
+	data[0].Langkah[2] = "Tambahkan_nasi_dan_kecap"
+	data[0].Langkah[3] = "Aduk_rata_dan_sajikan"
+
+	// resep 2 soto ayam
+	data[1].Judul = "Soto_Ayam"
+	data[1].Kategori = "Makanan_Utama"
+	data[1].BahanUtama = "Ayam"
+	data[1].Durasi = 45
+	data[1].JmlBahan = 6
+	data[1].JmlLangkah = 4
+	data[1].Bahan[0] = "Ayam_500_gram"
+	data[1].Bahan[1] = "Kunyit_3_cm"
+	data[1].Bahan[2] = "Serai_2_batang"
+	data[1].Bahan[3] = "Daun_jeruk_5_lembar"
+	data[1].Bahan[4] = "Bihun_100_gram"
+	data[1].Bahan[5] = "Tauge_secukupnya"
+	data[1].Langkah[0] = "Rebus_ayam_hingga_matang"
+	data[1].Langkah[1] = "Tumis_bumbu_halus_dan_rempah"
+	data[1].Langkah[2] = "Masukkan_ke_kuah_dan_masak"
+	data[1].Langkah[3] = "Sajikan_dengan_bihun_dan_tauge"
+
+	// resep 3 rendang
+	data[2].Judul = "Rendang_Daging"
+	data[2].Kategori = "Makanan_Utama"
+	data[2].BahanUtama = "Daging_Sapi"
+	data[2].Durasi = 120
+	data[2].JmlBahan = 6
+	data[2].JmlLangkah = 4
+	data[2].Bahan[0] = "Daging_sapi_1_kg"
+	data[2].Bahan[1] = "Santan_kelapa_1_liter"
+	data[2].Bahan[2] = "Cabai_merah_15_buah"
+	data[2].Bahan[3] = "Bawang_merah_10_siung"
+	data[2].Bahan[4] = "Serai_3_batang"
+	data[2].Bahan[5] = "Daun_kunyit_2_lembar"
+	data[2].Langkah[0] = "Haluskan_bumbu_dan_tumis"
+	data[2].Langkah[1] = "Masukkan_daging_dan_santan"
+	data[2].Langkah[2] = "Masak_hingga_kuah_menyusut"
+	data[2].Langkah[3] = "Aduk_terus_hingga_kering_kehitaman"
+
+	// resep 4 es teh manis
+	data[3].Judul = "Es_Teh_Manis"
+	data[3].Kategori = "Minuman"
+	data[3].BahanUtama = "Teh"
+	data[3].Durasi = 5
+	data[3].JmlBahan = 3
+	data[3].JmlLangkah = 3
+	data[3].Bahan[0] = "Teh_celup_1_kantong"
+	data[3].Bahan[1] = "Gula_pasir_3_sdm"
+	data[3].Bahan[2] = "Es_batu_secukupnya"
+	data[3].Langkah[0] = "Seduh_teh_dengan_air_panas"
+	data[3].Langkah[1] = "Tambahkan_gula_dan_aduk_rata"
+	data[3].Langkah[2] = "Masukkan_es_batu_dan_sajikan"
+
+	// resep 5 pisang goreng
+	data[4].Judul = "Pisang_Goreng"
+	data[4].Kategori = "Cemilan"
+	data[4].BahanUtama = "Pisang"
+	data[4].Durasi = 15
+	data[4].JmlBahan = 4
+	data[4].JmlLangkah = 3
+	data[4].Bahan[0] = "Pisang_raja_6_buah"
+	data[4].Bahan[1] = "Tepung_terigu_150_gram"
+	data[4].Bahan[2] = "Gula_pasir_3_sdm"
+	data[4].Bahan[3] = "Minyak_goreng_secukupnya"
+	data[4].Langkah[0] = "Buat_adonan_tepung_dan_gula"
+	data[4].Langkah[1] = "Celupkan_pisang_ke_adonan"
+	data[4].Langkah[2] = "Goreng_hingga_keemasan"
+
+	// resep 6 sayur bayam
+	data[5].Judul = "Sayur_Bayam"
+	data[5].Kategori = "Sayuran"
+	data[5].BahanUtama = "Bayam"
+	data[5].Durasi = 10
+	data[5].JmlBahan = 4
+	data[5].JmlLangkah = 3
+	data[5].Bahan[0] = "Bayam_2_ikat"
+	data[5].Bahan[1] = "Jagung_manis_1_buah"
+	data[5].Bahan[2] = "Bawang_merah_4_siung"
+	data[5].Bahan[3] = "Garam_secukupnya"
+	data[5].Langkah[0] = "Rebus_air_dan_masukkan_jagung"
+	data[5].Langkah[1] = "Tambahkan_bayam_dan_bumbu"
+	data[5].Langkah[2] = "Masak_sebentar_dan_sajikan"
+
+	*jumlah = 6
+}
+
 func main() {
 	var data arrResep
 	var jumlah int
 
+	initDummyData(&data, &jumlah)
 	menu(&data, &jumlah)
 }
